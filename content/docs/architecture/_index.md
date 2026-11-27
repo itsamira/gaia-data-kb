@@ -1,14 +1,14 @@
 ---
 isIndex: true
 draft: false
-title: Architecture
+title: Architecture technique
 url: architecture
-description: Les pilliers communs
+description: Vue d'ensemble de l'architecture technique GAIA Data
 hero:
   title: Architecture technique
-  text: L’architecture GAIA Data est organisée autour de 4 piliers fonctionnels et d’un socle transversal d’interopérabilité. Cette structure reflète l’intégralité du cycle de vie des données scientifiques, depuis leur acquisition jusqu’à leur accès et leur valorisation.
+  text: L’architecture GAIA Data repose sur une infrastructure distribuée et fédérée, avec des services hébergés par les pôles nationaux des données et des infrastructures numériques nationales. Elle est organisée autour de 4 piliers fonctionnels et d’un socle transversal d’interopérabilité. Cette structure reflète l’intégralité du cycle de vie des données scientifiques, depuis leur acquisition jusqu’à leur accès et leur valorisation. 
   image:
-    src: https://res.cloudinary.com/uncinq/image/upload/v1758116462/123.Website-builder_phc3b0.svg
+    src: /images/uploads/architecture.png
   ctas:
 ---
 

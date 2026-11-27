@@ -2,6 +2,8 @@ imports:
   # Content
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
   - path: github.com/hugolify/hugolify-theme-docs/v2
+  - path: github.com/hugolify/hugolify-theme-services-categories # Taxonomy categories for services section.
+  - path: github.com/hugolify/hugolify-theme-services #
 
 
   # Core theme
@@ -9,11 +11,12 @@ imports:
   - path: github.com/hugolify/hugolify-theme-icons # Lucide and Simple Icons
   - path: github.com/hugolify/hugolify-theme-design-system # CSS and JS
 
+
   # CMS
   - path: github.com/hugolify/hugolify-admin/v2
 
   # # Your GitLab content
-  # - path: gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git
-  #   mounts:
-  #     - source: docs/
-  #       target: content/architecture
+  - path: gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git
+    mounts:
+       - source: docs/
+         target: content/docs/architecture

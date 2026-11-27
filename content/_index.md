@@ -45,8 +45,10 @@ blocks:
       briques logicielles et les interfaces dans des équipes durables, capables
       d’assurer leur maintenance et leur évolution."
     image:
-      src: /images/uploads/900-506-max.png
-    ctas: []
+      src: /images/uploads/web-livesketching_gaiadata3_0006_centre-de-calcul.png
+    ctas:
+      - text: Voir Infrastructure Fédérée GAIA Data
+        url: /infrastructure-federee-gaia-data
   - type: editorial
     title: Standardisation et interopérabilité des services
     text: "Pour proposer des services à forte valeur ajoutée, GAIA Data mise sur une
@@ -74,14 +76,5 @@ blocks:
     image:
       src: /images/uploads/web-livsketching_gaiadata-1_0009_gaïa-data-planète-terre.png
     ctas: []
-  - type: selected-pages
-    section: pages
-    source: selection
-    show_more: true
-    items:
-      - infrastructure-federee-gaia-data/_index
-    parent: architecture/_index
-    heading:
-      title: Pages
 noIndex: true
 ---

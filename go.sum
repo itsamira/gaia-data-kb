@@ -14,6 +14,10 @@ github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 h1:gacYtCz4lJIhjvK6f5gFKW
 github.com/hugolify/hugolify-theme-icons-lucide v1.0.0/go.mod h1:nlTKWccuaiEJam2XEG+c3R749dyau1oo8rmVuQz2JsU=
 github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 h1:0G+Ie3TdvgcU9o18ues/t/UGrhrs1DbQySix0rQjs00=
 github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0/go.mod h1:GGa+ioNHu0t+kINKvqekEtM9nGvycQwQlsRzM1JyCeg=
+github.com/hugolify/hugolify-theme-services v1.0.7 h1:zwMs4HZ+5rMYwXCMabR17oOr8+TRcBNvfCleLX62nAw=
+github.com/hugolify/hugolify-theme-services v1.0.7/go.mod h1:cQLM7C338M+jGK9Lk1rg+4VOymcKkDFJLPgfrtp3Xtg=
+github.com/hugolify/hugolify-theme-services-categories v1.0.4 h1:iU2bajUceNTQnxvHqT48Oyf+IH1hRrt1wuoFTo10InM=
+github.com/hugolify/hugolify-theme-services-categories v1.0.4/go.mod h1:Oo6t04/3azdXOOU1LvKmKeYGGF+tWUp9xq/FhJ9eVfY=
 github.com/hugolify/hugolify-theme/v2 v2.81.1 h1:nqzXU9fmjwcxJs+soX4R/Jtt6dcBI/KECzykiQdJu1E=
 github.com/hugolify/hugolify-theme/v2 v2.81.1/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
 github.com/lucide-icons/lucide v0.265.1-0.20261126093225-7af21af58076 h1:iMa+H6DCDO6CWEvBKFszhxl4kA99jB1ZO5M/bRrInr8=
@@ -24,5 +28,5 @@ github.com/orestbida/cookieconsent v3.3.0+incompatible h1:QmOH++JZIJizGRj5WInJbV
 github.com/orestbida/cookieconsent v3.3.0+incompatible/go.mod h1:8N46VI/40AwvzASJDpiwfbu6zylSzKSDZRUVNmVXLxw=
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 h1:KMtcHeiD7TpsH/GQhibbHc1Nd8SB3p2VW6S3lCYk4Vs=
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5/go.mod h1:oOgUUt8yVYOso/wEBi2ojfZP2MU/xxiNccIpaE+jCvE=
-gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261126151505-7cdef16ac250 h1:+ZmcPDc1gpVNsq5uHhosjzh79X/zUmnIPy13himA5Cc=
-gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261126151505-7cdef16ac250/go.mod h1:0M4OKTNdfmKuasxErNTRM4xpleVPHTRWtdtI5LHAk+k=
+gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127154756-dc2158f2ba29 h1:5DljVwo4b0JA4UrjY+Da8by7elb1ytK05x6Z131L/es=
+gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127154756-dc2158f2ba29/go.mod h1:0M4OKTNdfmKuasxErNTRM4xpleVPHTRWtdtI5LHAk+k=
