@@ -1,15 +1,15 @@
 {
-  "name": "hugolify-template",
-  "version": "2.0.0",
-  "homepage": "https://www.hugolify.io",
-  "repository": "https://github.com/hugolify/hugolify-template",
+  "name": "gaiadata-template",
+  "version": "1.0.0",
+  "homepage": "https://kb.earth-data.fr",
+  "repository": "https://github.com/itsamira/gaia-data-kb-theme",
   "bugs": {
-    "url": "https://github.com/hugolify/hugolify-template/issues"
+    "url": "https://github.com/itsamira/gaia-data-kb-theme/issues"
   },
   "author": {
-    "email": "sebousan@gmail.com",
-    "name": "Sébastien Moulène",
-    "url": "https://www.sebastienmoulene.com/"
+    "email": "amira.azizan@data-terra.org",
+    "name": "Amira Azizan",
+    "url": "/"
   },
   "license": "MIT",
   "private": true,

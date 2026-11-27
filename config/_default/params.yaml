@@ -1,1 +1,11 @@
 _merge: deep
+docs:
+  thumbnail:
+    desktop: '38x38'
+    mobile: '38x38'
+    scrollsnap: '38x38'
+search:
+  enable: true # boolean, required for the block to render
+  showEmptyFilters: true # boolean (optional)
+  showImages: true # boolean (optional)
+  showSubResults: true # boolean (optional)
