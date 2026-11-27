@@ -1,0 +1,6 @@
+@layer components {
+  .block-brand {
+    --block-color-background: var(--color-brand);
+    --color-text: var(--color-on-brand);
+  }
+}

@@ -3,24 +3,30 @@ isIndex: true
 draft: false
 title: Base de connaissances GAIA Data
 description: Documentations techniques et ressources destinées aux équipes
-  techniques et aux communautés scientifiques utilisant ou contribuant à
-  l’e-infrastructure GAIA Data.
+  techniques et aux communautés scientifiques utilisant ou contribuant à la
+  plateforme GAIA Data.
 image:
   src: ""
 hero:
-  title: Base de connaissances GAIA Data
+  title: Base de connaissances
   image:
     src: ""
     background: false
     darken: true
-  surtitle: ""
+  surtitle: Plateforme GAIA Data
   ui:
-    align: end
+    align: center
     vertical_align: center
-    theme: dark
+    theme: brand
+    darken: true
   text: Documentations techniques et ressources destinées aux équipes techniques
-    et aux communautés scientifiques utilisant ou contribuant à
-    l’e-infrastructure GAIA Data.
+    et aux communautés scientifiques utilisant ou contribuant à la plateforme
+    GAIA Data.
+  ctas:
+    - text: Projet GAIA Data
+      url: https://www.gaia-data-.org
+      blank: true
+      link: false
 blocks:
   - type: title
     heading:

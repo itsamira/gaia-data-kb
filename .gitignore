@@ -7,3 +7,5 @@ resources
 .netlify
 jsconfig.json
 package.hugo.json
+.vscode/settings.json
+hugo_stats.json

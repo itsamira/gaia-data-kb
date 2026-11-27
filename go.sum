@@ -4,10 +4,14 @@ github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03 h1:TyZM0MK9+09/
 github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03/go.mod h1:CJ8UtS8LPLOSmpvwRkQJkwqOwwXaDfH5S7iG83GKAlY=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-58 h1:Y/ovxjFSTOYQ5d8eb2R+bM6sDmkRDY1UjjbNmz+U++g=
 github.com/hugolify/hugolify-admin/v2 v2.0.0-58/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
+github.com/hugolify/hugolify-admin/v2 v2.0.0-60 h1:yFcjn0jliB484kN+l3gwU9/n1fhFdt+vMWITB9KQ4OM=
+github.com/hugolify/hugolify-admin/v2 v2.0.0-60/go.mod h1:lPDkZn5SuJ2zB96xU/kKH3gNWOovqgxutjgnBOin48M=
 github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f5fe h1:PUqAlbQr+xodqU8FYJWoIQeZIemK7JdwL0u+3wKcRrI=
 github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f5fe/go.mod h1:pmx1M5Ej9OhNx59jVsqRWhWHSv0JVx6U9txsqTWauTQ=
 github.com/hugolify/hugolify-theme-docs/v2 v2.0.0-20261113130657-aa46c1a38290 h1:0mmJEoh+IonMTCXE5Gg7nNDEYWJiPit5Aj3/4mVD2lA=
 github.com/hugolify/hugolify-theme-docs/v2 v2.0.0-20261113130657-aa46c1a38290/go.mod h1:L+idmDTe/Y+zi2lxe7BakjDgywPvNJ5NISKvEb/DwrU=
+github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 h1:WcT7LBsm6QrSCSFBpmE4GfVjDSkEg/GY7AywAQJihfA=
+github.com/hugolify/hugolify-theme-docs/v2 v2.7.0/go.mod h1:L+idmDTe/Y+zi2lxe7BakjDgywPvNJ5NISKvEb/DwrU=
 github.com/hugolify/hugolify-theme-icons v1.9.0 h1:lhBYhKpvmF8yDjioEnEj/pRlvvO2tMgBY/5e/jm8vWs=
 github.com/hugolify/hugolify-theme-icons v1.9.0/go.mod h1:qH/RNcmaZI1oa+xoU2W2aGGG3d1b9JEAIT54jfA5ufs=
 github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 h1:gacYtCz4lJIhjvK6f5gFKWhCpJy4JrCzkriD6LA0iyg=
@@ -20,6 +24,8 @@ github.com/hugolify/hugolify-theme-services-categories v1.0.4 h1:iU2bajUceNTQnxv
 github.com/hugolify/hugolify-theme-services-categories v1.0.4/go.mod h1:Oo6t04/3azdXOOU1LvKmKeYGGF+tWUp9xq/FhJ9eVfY=
 github.com/hugolify/hugolify-theme/v2 v2.81.1 h1:nqzXU9fmjwcxJs+soX4R/Jtt6dcBI/KECzykiQdJu1E=
 github.com/hugolify/hugolify-theme/v2 v2.81.1/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
+github.com/hugolify/hugolify-theme/v2 v2.81.2 h1:4OvUpL4MG4Lmyut3ZCUvdSqTEVZqYJJa2u15ld9aKHo=
+github.com/hugolify/hugolify-theme/v2 v2.81.2/go.mod h1:49bO1E1dltejQfsaP5EYB4dv7oOUDhyWWio9OWK9FAw=
 github.com/lucide-icons/lucide v0.265.1-0.20261126093225-7af21af58076 h1:iMa+H6DCDO6CWEvBKFszhxl4kA99jB1ZO5M/bRrInr8=
 github.com/lucide-icons/lucide v0.265.1-0.20261126093225-7af21af58076/go.mod h1:0HX/9u6n25zuV2HgBIuqfMfDktGNXmsvYqL1cOK4aWc=
 github.com/midzer/tobii v3.2.1+incompatible h1:7OzFt5SKgpo1BROxIK6xHY99Odeg6z2pvpfFXOFmdWM=
@@ -30,3 +36,5 @@ github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5 h1:KMtcH
 github.com/simple-icons/simple-icons v0.0.0-20260607021030-c3777a7e48a5/go.mod h1:oOgUUt8yVYOso/wEBi2ojfZP2MU/xxiNccIpaE+jCvE=
 gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127154756-dc2158f2ba29 h1:5DljVwo4b0JA4UrjY+Da8by7elb1ytK05x6Z131L/es=
 gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127154756-dc2158f2ba29/go.mod h1:0M4OKTNdfmKuasxErNTRM4xpleVPHTRWtdtI5LHAk+k=
+gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127171959-e3ddece31ec5 h1:VDGyQQJVAYy0UqhHCWJ4bWhmxdiQ2pEvXWSAdQdIRnM=
+gitlab.in2p3.fr/gaia-data/cellule-technique/specification-architecture.git v0.0.0-20261127171959-e3ddece31ec5/go.mod h1:0M4OKTNdfmKuasxErNTRM4xpleVPHTRWtdtI5LHAk+k=

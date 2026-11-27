@@ -1,5 +1,7 @@
 {
-  "dependencies": {},
+  "dependencies": {
+    "prettier-plugin-go-template": "^0.0.15"
+  },
   "devDependencies": {
     "@uncinq/component-tokens": "^1.0.0",
     "@uncinq/css-base": "^1.0.0",

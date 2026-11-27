@@ -1,7 +1,9 @@
 {
-  "sum": "82e3dfe9f3274ee",
+  "sum": "b684cec984e06d13",
   "dependencySources": {
-    "dependencies": {},
+    "dependencies": {
+      "prettier-plugin-go-template": "github.com/hugolify/hugolify-theme-services-categories"
+    },
     "devDependencies": {
       "@uncinq/component-tokens": "github.com/hugolify/hugolify-theme-docs/v2",
       "@uncinq/css-base": "github.com/hugolify/hugolify-theme-design-system",

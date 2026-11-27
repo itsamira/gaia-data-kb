@@ -1,0 +1,15 @@
+@layer tokens {
+  :root {
+    --color-brand: oklch(73.493% 0.12001 196.971);
+    --color-brand-hover: oklch(82.571% 0.12102 158.841);
+    --color-brand-muted: oklch(73.547% 0.01525 238.272);
+    --color-brand-strong: oklch(30.428% 0.08846 288.095);
+
+    /* Accent drives links, active states and focus */
+    --color-accent: var(--color-brand);
+    --color-accent-hover: var(--color-brand-hover);
+    /*If brand color is light and thus needed a dark text */
+    --color-on-brand: var(--color-black);
+
+  }
+}
