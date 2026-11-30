@@ -1,15 +1,76 @@
+/* GAIA Data design tokens — palette and surfaces aligned with the
+   GAIA Data knowledge base. Colours are expressed in OKLCH. */
 @layer tokens {
-  :root {
-    --color-brand: oklch(73.493% 0.12001 196.971);
-    --color-brand-hover: oklch(82.571% 0.12102 158.841);
-    --color-brand-muted: oklch(73.547% 0.01525 238.272);
-    --color-brand-strong: oklch(30.428% 0.08846 288.095);
+  :root {
+    /* Brand and accent: deep teal / teal mid, with dark hover shades */
+    --color-brand: oklch(48.880% 0.08036 194.845);
+    --color-brand-hover: oklch(31.469% 0.04814 194.985);
+    --color-brand-muted: oklch(93.018% 0.02730 196.692);
+    --color-brand-strong: oklch(31.469% 0.04814 194.985);
 
-    /* Accent drives links, active states and focus */
-    --color-accent: var(--color-brand);
-    --color-accent-hover: var(--color-brand-hover);
-    /*If brand color is light and thus needed a dark text */
-    --color-on-brand: var(--color-black);
+    --color-accent: oklch(51.125% 0.11153 248.758));
+    --color-accent-hover: oklch(31.469% 0.04814 194.985);
+    --color-accent-muted: oklch(93.018% 0.02730 196.692);
+    --color-accent-strong: oklch(31.469% 0.04814 194.985);
+
+    /* Brand is dark, so content on it must be light */
+    --color-on-brand: var(--color-white);
+    --color-on-accent: var(--color-white);
+
+    /* Surfaces and text */
+    --color-background: oklch(100% 0 89.88);
+    --color-background-muted: oklch(95.935% 0.01383 219.620);
+    --color-background-surface: var(--color-white);
+    
+    --color-text: oklch(28.288% 0.03441 249.127);
+    --color-text-muted: oklch(58.811% 0.03549 239.790);
+    --color-heading: oklch(28.130% 0.05968 247.999);
+    --color-border: oklch(92.402% 0.01601 233.032);
+
+    /* Links follow the accent; active states already reference the accent */
+    --color-link: var(--color-accent);
+    --color-link-hover: var(--color-accent-hover);
+
+    /* Status colours: green, blue, orange, crimson */
+    --color-success: oklch(53.094% 0.11118 146.931);
+    --color-success-hover: oklch(46.034% 0.09290 147.858);
+    --color-success-muted: oklch(91.584% 0.03356 150.819);
+    --color-success-strong: oklch(39.217% 0.08045 147.162);
+
+    --color-info: oklch(45.486% 0.10185 247.743);
+    --color-info-hover: oklch(40.377% 0.08977 246.418);
+    --color-info-muted: oklch(90.616% 0.02331 246.055);
+    --color-info-strong: oklch(33.907% 0.07444 247.918);
+
+    --color-warning: oklch(66.922% 0.14758 53.859);
+    --color-warning-hover: oklch(53.943% 0.13055 51.278);
+    --color-warning-muted: oklch(96.074% 0.03545 79.686);
+    --color-warning-strong: oklch(45.029% 0.12394 47.315);
+
+    --color-danger: oklch(42.052% 0.14714 13.369);
+    --color-danger-hover: oklch(35.109% 0.12272 12.982);
+    --color-danger-muted: oklch(88.994% 0.02604 356.351);
+    --color-danger-strong: oklch(31.386% 0.10833 16.575);
+
+    /* Component shape and header */
+    --item-border-radius: 10px;
+    --btn-border-radius: 6px;
+    --badge-border-radius: var(--radius-pill);
+
+    --header-color-background: oklch(51.125% 0.11153 248.758);
+    --header-color-border: var(--color-accent);
+    --header-color-link: var(--color-white);
+    --header-color-text: var(--color-accent);
+    --header-height: 64px;
+    --header-shadow: 0 2px 12px oklch(0 0 0 / 0.18);
+    --header-gradient: linear-gradient(
+      135deg,
+      oklch(28.130% 0.05968 247.999) 0%,
+      oklch(51.125% 0.11153 248.758) 60%,
+      oklch(48.880% 0.08036 194.845) 100%
+      );
+    --footer-color-background: var(--color-background-muted);
+
 
   }
 }

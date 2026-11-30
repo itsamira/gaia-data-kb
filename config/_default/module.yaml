@@ -2,8 +2,13 @@ imports:
   # Content
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
   - path: github.com/hugolify/hugolify-theme-docs/v2
-  - path: github.com/hugolify/hugolify-theme-services-categories # Taxonomy categories for services section.
-  - path: github.com/hugolify/hugolify-theme-services #
+  # - path: github.com/hugolify/hugolify-theme-services-categories # Taxonomy categories for services section.
+  # - path: github.com/hugolify/hugolify-theme-services #
+  - path: github.com/hugolify/hugolify-theme-posts/v2 
+  - path: github.com/hugolify/hugolify-theme-posts-authors/v2
+  - path: github.com/hugolify/hugolify-theme-posts-categories/v2
+  - path: github.com/hugolify/hugolify-theme-posts-tags/v2
+  - path: github.com/hugolify/hugolify-theme-persons/v2
 
 
   # Core theme

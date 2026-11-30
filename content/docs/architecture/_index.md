@@ -3,6 +3,7 @@ isIndex: true
 draft: false
 title: Architecture technique
 url: architecture
+icon: drafting-compass
 description: Vue d'ensemble de l'architecture technique GAIA Data
 hero:
   title: Architecture technique

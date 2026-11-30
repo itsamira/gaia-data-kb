@@ -1,20 +1,23 @@
-docs:
-  thumbnail:
-    desktop: '38x38'
-    mobile: '38x38'
-    scrollsnap: '38x38'
+_merge: deep
+
 search:
   enable: true # boolean, required for the block to render
-  showEmptyFilters: true # boolean (optional)
-  showImages: true # boolean (optional)
-  showSubResults: true # boolean (optional)
+parallax:
+  enable: false # default false, Set true to enable
 logo:
-  header: '/assets/images/logo.svg'
-  footer: '/assets/images/logo.svg' # default: /assets/images/logo.svg
+  header: ''
+  footer: '/assets/images/logo_gaiadata.svg' # default: /assets/images/logo.svg
 image:
   retina:
     desktop: true # default false, Set true to enable retina for desktop
-
+hero:
+  cover:
+    desktop: '1600x400'
+    mobile: '360x400'
+    home: # optional
+      desktop: '1900x800'
+      mobile: '360x480'
+      
 admin:
   fields:
     theme:

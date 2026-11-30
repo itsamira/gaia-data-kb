@@ -6,11 +6,18 @@ require (
 	github.com/Splidejs/splide v4.1.3+incompatible // indirect
 	github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03 // indirect
 	github.com/hugolify/hugolify-admin/v2 v2.0.0-60 // indirect
+	github.com/hugolify/hugolify-theme-casestudies/v2 v2.2.0 // indirect
 	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261126112927-22a4a862f5fe // indirect
 	github.com/hugolify/hugolify-theme-docs/v2 v2.7.0 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 // indirect
+	github.com/hugolify/hugolify-theme-persons/v2 v2.17.0 // indirect
+	github.com/hugolify/hugolify-theme-places/v2 v2.10.0 // indirect
+	github.com/hugolify/hugolify-theme-posts-authors/v2 v2.6.0 // indirect
+	github.com/hugolify/hugolify-theme-posts-categories/v2 v2.4.0 // indirect
+	github.com/hugolify/hugolify-theme-posts-tags/v2 v2.4.0 // indirect
+	github.com/hugolify/hugolify-theme-posts/v2 v2.9.0 // indirect
 	github.com/hugolify/hugolify-theme-services v1.0.7 // indirect
 	github.com/hugolify/hugolify-theme-services-categories v1.0.4 // indirect
 	github.com/hugolify/hugolify-theme/v2 v2.81.2 // indirect

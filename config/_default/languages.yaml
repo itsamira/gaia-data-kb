@@ -1,11 +1,11 @@
-# fr:
-#   locale: fr
-#   label: Français
-#   title: Demo Hugolify
-#   weight: 2
+fr:
+  locale: fr
+  label: Français
+  title: Base de connaissance GAIA Data
+  weight: 1
 
 en:
   locale: en
   label: English
-  title: Hugolify demo
-  weight: 1
+  title: GAIA Data knowledge base
+  weight: 2
