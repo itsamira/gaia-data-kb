@@ -3,4 +3,15 @@
     --block-color-background: var(--color-brand);
     --color-text: var(--color-on-brand);
   }
+  .block-light {
+    --block-color-background: var(--color-accent-muted);
+    --color-text: var(--color-text-muted);
+  }
 }
+
+@layer layouts {
+  header[role="banner"] {
+    background-image: var(--header-gradient);
+  }
+}
+

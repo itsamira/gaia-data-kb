@@ -1,8 +1,5 @@
-docs:
-  thumbnail:
-    desktop: '38x38'
-    mobile: '38x38'
-    scrollsnap: '38x38'
+_merge: deep
+
 search:
   enable: true # boolean, required for the block to render
   showEmptyFilters: true # boolean (optional)
@@ -14,7 +11,14 @@ logo:
 image:
   retina:
     desktop: true # default false, Set true to enable retina for desktop
-
+hero:
+  cover:
+    desktop: '1600x400'
+    mobile: '360x400'
+    home: # optional
+      desktop: '1900x800'
+      mobile: '360x480'
+      
 admin:
   fields:
     theme:
