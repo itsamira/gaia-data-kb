@@ -8,7 +8,11 @@
     --color-brand-muted: oklch(93.018% 0.02730 196.692);
     --color-brand-strong: oklch(31.469% 0.04814 194.985);
 
+<<<<<<< HEAD
     --color-accent: oklch(51.125% 0.11153 248.758));
+=======
+    --color-accent: oklch(59.411% 0.09608 194.878);
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
     --color-accent-hover: oklch(31.469% 0.04814 194.985);
     --color-accent-muted: oklch(93.018% 0.02730 196.692);
     --color-accent-strong: oklch(31.469% 0.04814 194.985);
@@ -69,7 +73,11 @@
       oklch(51.125% 0.11153 248.758) 60%,
       oklch(48.880% 0.08036 194.845) 100%
       );
+<<<<<<< HEAD
     --footer-color-background: var(--color-background-muted);
+=======
+    --footer-color-background: var(--color-brand-muted);
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
 
 
   }

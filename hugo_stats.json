@@ -42,6 +42,7 @@
       "td",
       "th",
       "thead",
+      "time",
       "title",
       "tr",
       "ul"
@@ -55,6 +56,10 @@
       "block-content",
       "block-editorial",
       "block-embed",
+<<<<<<< HEAD
+=======
+      "block-full",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "block-large",
       "block-light",
       "block-logos",
@@ -62,7 +67,12 @@
       "block-selected",
       "block-selected-docs",
       "block-small",
+<<<<<<< HEAD
+=======
+      "block-start",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "block-title",
+      "block-xsmall",
       "bottom",
       "brand",
       "breadcrumb-wrapper",
@@ -74,6 +84,10 @@
       "col-large",
       "col-medium",
       "col-small",
+<<<<<<< HEAD
+=======
+      "col-xsmall",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "container",
       "container-list",
       "container-single",
@@ -81,6 +95,7 @@
       "content-body",
       "credit",
       "cta",
+      "date",
       "description",
       "doc",
       "docs",
@@ -89,9 +104,17 @@
       "drawer-start",
       "dropdown",
       "dropdown-menu",
+<<<<<<< HEAD
       "dropdown-toggle",
       "editorial",
       "embed",
+=======
+      "dropdown-menu-end",
+      "dropdown-toggle",
+      "editorial",
+      "embed",
+      "footing",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "grid",
       "header",
       "heading",
@@ -136,15 +159,25 @@
       "nav-primary",
       "next",
       "offset-center",
+      "page",
       "page-docs",
+<<<<<<< HEAD
+=======
+      "page-posts",
+      "page-services",
+      "pages",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "pagination-between",
       "pagination-between-with-title",
       "panel-inline-md",
       "panel-trigger-md",
       "paragraph",
+      "post",
+      "posts",
       "preload",
       "previous",
       "raw",
+      "reading-time",
       "row",
       "scrollsnap-md",
       "search",
@@ -155,7 +188,14 @@
       "section-persons",
       "section-posts",
       "section-privacy-policy",
+<<<<<<< HEAD
       "section-sitemap",
+=======
+      "section-services",
+      "section-services_categories",
+      "section-sitemap",
+      "share",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "sidebar",
       "sidebar--menu",
       "sidebarmenu",
@@ -163,6 +203,11 @@
       "sitemap-pages",
       "sitemap-persons",
       "sitemap-posts",
+<<<<<<< HEAD
+=======
+      "sitemap-services",
+      "sitemap-services_categories",
+>>>>>>> b4fba9b839971f28db41f6be5d7483d41b25cac2
       "surtitle",
       "taxonomy-authors",
       "taxonomy-categories",
